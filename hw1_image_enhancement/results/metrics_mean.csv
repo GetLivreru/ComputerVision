@@ -1,0 +1,6 @@
+method,psnr_db,ssim,mae
+baseline,15.904,0.5835,36.919
+stretch_rgb,19.96,0.4598,22.035
+stretch_L,19.169,0.5434,23.435
+heq_L,14.862,0.4117,41.028
+nlm_stretch_L,19.541,0.7405,21.827
