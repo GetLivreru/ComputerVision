@@ -1,0 +1,26 @@
+{
+  "logreg": {
+    "selected_param": 0.01,
+    "val_accuracy": 0.876358695652174,
+    "test_accuracy": 0.856909239574816,
+    "test_macro_f1": 0.8550813055606785,
+    "train_accuracy": 0.9881114130434783,
+    "total_time_s": 45.95923357999993
+  },
+  "linear_svm": {
+    "selected_param": 0.005,
+    "val_accuracy": 0.876358695652174,
+    "test_accuracy": 0.8408285636413192,
+    "test_macro_f1": 0.8376811574564602,
+    "train_accuracy": 0.993546195652174,
+    "total_time_s": 55.742431947
+  },
+  "random_forest": {
+    "selected_param": 300,
+    "val_accuracy": 0.8641304347826086,
+    "test_accuracy": 0.8255655491959663,
+    "test_macro_f1": 0.8206301077842779,
+    "train_accuracy": 1.0,
+    "total_time_s": 67.37931190799986
+  }
+}

@@ -1,0 +1,11 @@
+true,predicted,count,n_true_class
+Chihuahua,Shiba Inu,20,100
+American Pit Bull Terrier,American Bulldog,18,100
+American Pit Bull Terrier,Staffordshire Bull Terrier,17,100
+Ragdoll,Birman,17,100
+British Shorthair,Russian Blue,17,100
+Birman,Ragdoll,16,100
+Russian Blue,British Shorthair,14,100
+Staffordshire Bull Terrier,American Bulldog,14,89
+Staffordshire Bull Terrier,Boxer,14,89
+Chihuahua,Sphynx,11,100

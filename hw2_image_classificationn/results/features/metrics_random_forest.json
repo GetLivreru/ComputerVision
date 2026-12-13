@@ -1,0 +1,43 @@
+{
+  "approach": "Features + RandomForest (300 trees)",
+  "classifier_key": "random_forest",
+  "smoke_test_only": false,
+  "selected_param": 300,
+  "grid": [
+    {
+      "param": 300,
+      "val_acc": 0.8641304347826086,
+      "fit_time_s": 24.882953960999885
+    }
+  ],
+  "test_accuracy": 0.8255655491959663,
+  "test_macro_f1": 0.8206301077842779,
+  "train_accuracy": 1.0,
+  "val_accuracy": 0.8641304347826086,
+  "trainable_params": 0,
+  "cnn_trainable_params": 0,
+  "feature_dim": 576,
+  "feature_extraction_time_s": 42.49635794699998,
+  "classifier_fit_time_s": 24.882953960999885,
+  "total_time_s": 67.37931190799986,
+  "grid_search_time_s": 25.002220368000053,
+  "preprocessing": "StandardScaler fitted on train features only; no PCA",
+  "selection_rule": "best val accuracy over the grid",
+  "seed": 42,
+  "determinism": {
+    "seed": 42,
+    "deterministic_algorithms": true,
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false
+  },
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "scikit_learn": "1.6.1",
+    "numpy": "2.4.6",
+    "cuda_available": true,
+    "device_name": "Tesla T4",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39"
+  }
+}

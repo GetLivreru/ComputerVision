@@ -1,0 +1,58 @@
+{
+  "approach": "Features + LogisticRegression (multinomial, L2)",
+  "classifier_key": "logreg",
+  "smoke_test_only": false,
+  "selected_param": 0.01,
+  "grid": [
+    {
+      "param": 0.01,
+      "val_acc": 0.876358695652174,
+      "fit_time_s": 3.4628756329999533
+    },
+    {
+      "param": 0.1,
+      "val_acc": 0.8668478260869565,
+      "fit_time_s": 3.0329046320000543
+    },
+    {
+      "param": 1.0,
+      "val_acc": 0.8573369565217391,
+      "fit_time_s": 1.0973401169999306
+    },
+    {
+      "param": 10.0,
+      "val_acc": 0.8627717391304348,
+      "fit_time_s": 0.7088700680000102
+    }
+  ],
+  "test_accuracy": 0.856909239574816,
+  "test_macro_f1": 0.8550813055606785,
+  "train_accuracy": 0.9881114130434783,
+  "val_accuracy": 0.876358695652174,
+  "trainable_params": 0,
+  "cnn_trainable_params": 0,
+  "feature_dim": 576,
+  "feature_extraction_time_s": 42.49635794699998,
+  "classifier_fit_time_s": 3.4628756329999533,
+  "total_time_s": 45.95923357999993,
+  "grid_search_time_s": 8.339234165999983,
+  "preprocessing": "StandardScaler fitted on train features only; no PCA",
+  "selection_rule": "best val accuracy over the grid",
+  "seed": 42,
+  "determinism": {
+    "seed": 42,
+    "deterministic_algorithms": true,
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false
+  },
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "scikit_learn": "1.6.1",
+    "numpy": "2.4.6",
+    "cuda_available": true,
+    "device_name": "Tesla T4",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39"
+  }
+}

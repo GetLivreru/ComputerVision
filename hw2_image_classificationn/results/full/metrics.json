@@ -1,0 +1,40 @@
+{
+  "approach": "Full fine-tuning",
+  "smoke_test_only": false,
+  "test_accuracy": 0.8413736713000818,
+  "test_macro_f1": 0.8390604343963703,
+  "train_accuracy": 0.9969429347826086,
+  "val_accuracy": 0.8940217391304348,
+  "trainable_params": 1555781,
+  "total_params": 1555781,
+  "trainable_tensors": "all",
+  "train_time_s": 272.73723648099997,
+  "best_epoch": 10,
+  "hyperparameters": {
+    "loss": "CrossEntropyLoss",
+    "optimizer": "AdamW",
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "batch_size": 32,
+    "epochs": 10,
+    "scheduler": "CosineAnnealingLR(T_max=epochs)",
+    "selection_rule": "best val accuracy (tie: lower val loss)"
+  },
+  "seed": 42,
+  "determinism": {
+    "seed": 42,
+    "deterministic_algorithms": true,
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false
+  },
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "scikit_learn": "1.6.1",
+    "numpy": "2.4.6",
+    "cuda_available": true,
+    "device_name": "Tesla T4",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39"
+  }
+}
